@@ -1,9 +1,9 @@
 <div dir="rtl" align="right">
 
-<h1 align="center">مدارك Ai | Madarik AI</h1>
+<h1 align="center">ASCII Converter | Madarik AI</h1>
 
 <p align="center">
-تطبيق أندرويد متعدد اللغات: أخبار، محادثة ذكية، توليد صور، وفحص أمني.
+تطبيق أندرويد يقوم بتحويل النصوص والصور إلى فن ASCII
 </p>
 
 <p align="center">

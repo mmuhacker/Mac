@@ -1,6 +1,7 @@
 <div dir="rtl" align="center">
 
-<h1 align="center">ASCII Converter<br>تحويل إلى فن ASCII </h1>
+<h1 align="center">ASCII Converter<br>
+  تحويل إلى فن ASCII</h1>
                                           
 <h1 align="center"</h1>
 

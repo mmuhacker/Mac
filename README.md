@@ -1,7 +1,7 @@
 <div dir="rtl" align="center">
 
 <h1 align="center">الكود الأمريكي القياسي لتبادل المعلومات<br>
-  محول أسكي</h1>
+  محول أسكي<br>American Standard Code for Information Interchange،</h1>
                                           
 
 <p align="center">

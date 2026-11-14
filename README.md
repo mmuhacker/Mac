@@ -1,7 +1,7 @@
 <div dir="rtl" align="center">
 
-<h1 align="center">ASCII Converter<br>
-  تحويل إلى فن أسكي</h1>
+<h1 align="center">الكود الأمريكي القياسي لتبادل المعلومات<br>
+  محول أسكي</h1>
                                           
 
 <p align="center">

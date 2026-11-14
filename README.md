@@ -1,8 +1,8 @@
 <div dir="rtl" align="center">
 
-<h1 align="center">ASCII Converter | Madarik AI</h1>
+<h1 align="center">ASCII Converter<br>تحويل إلى فن ASCII </h1>
                                           
-<h1 align="center">تحويل إلى فن ASCII</h1>
+<h1 align="center"</h1>
 
 <p align="center">
 تطبيق أندرويد يقوم بتحويل النصوص والصور إلى فن ASCII
